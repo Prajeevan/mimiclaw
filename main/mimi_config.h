@@ -13,6 +13,24 @@
 #ifndef MIMI_SECRET_WIFI_PASS
 #define MIMI_SECRET_WIFI_PASS       ""
 #endif
+#ifndef MIMI_SECRET_WIFI_SSID2
+#define MIMI_SECRET_WIFI_SSID2      ""
+#endif
+#ifndef MIMI_SECRET_WIFI_PASS2
+#define MIMI_SECRET_WIFI_PASS2      ""
+#endif
+#ifndef MIMI_SECRET_WIFI_SSID3
+#define MIMI_SECRET_WIFI_SSID3      ""
+#endif
+#ifndef MIMI_SECRET_WIFI_PASS3
+#define MIMI_SECRET_WIFI_PASS3      ""
+#endif
+#ifndef MIMI_SECRET_WIFI_SSID4
+#define MIMI_SECRET_WIFI_SSID4      ""
+#endif
+#ifndef MIMI_SECRET_WIFI_PASS4
+#define MIMI_SECRET_WIFI_PASS4      ""
+#endif
 #ifndef MIMI_SECRET_TG_TOKEN
 #define MIMI_SECRET_TG_TOKEN        ""
 #endif
@@ -39,6 +57,8 @@
 #define MIMI_WIFI_MAX_RETRY          10
 #define MIMI_WIFI_RETRY_BASE_MS      1000
 #define MIMI_WIFI_RETRY_MAX_MS       30000
+#define MIMI_WIFI_MAX_NETWORKS       8
+#define MIMI_WIFI_NETWORK_TIMEOUT_MS 15000
 
 /* Telegram Bot */
 #define MIMI_TG_POLL_TIMEOUT_S       30
@@ -118,6 +138,7 @@
 /* NVS Keys */
 #define MIMI_NVS_KEY_SSID            "ssid"
 #define MIMI_NVS_KEY_PASS            "password"
+#define MIMI_NVS_KEY_NET_COUNT       "net_count"
 #define MIMI_NVS_KEY_TG_TOKEN        "bot_token"
 #define MIMI_NVS_KEY_API_KEY         "api_key"
 #define MIMI_NVS_KEY_MODEL           "model"
