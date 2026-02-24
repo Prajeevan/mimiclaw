@@ -36,9 +36,32 @@ bool wifi_manager_is_connected(void);
 const char *wifi_manager_get_ip(void);
 
 /**
- * Save WiFi credentials to NVS.
+ * Save WiFi credentials to NVS, replacing any existing network list.
  */
 esp_err_t wifi_manager_set_credentials(const char *ssid, const char *password);
+
+/**
+ * Append a WiFi network to the NVS list (up to MIMI_WIFI_MAX_NETWORKS entries).
+ */
+esp_err_t wifi_manager_add_network(const char *ssid, const char *password);
+
+/**
+ * Remove the NVS network entry at the given zero-based index.
+ */
+esp_err_t wifi_manager_remove_network(int index);
+
+/**
+ * Return the number of networks currently stored in NVS (0 if none).
+ */
+int wifi_manager_get_network_count(void);
+
+/**
+ * Retrieve the SSID (and optionally password) of a stored network by index.
+ * Pass NULL for pass/pass_len if you only need the SSID.
+ */
+esp_err_t wifi_manager_get_network(int index,
+                                   char *ssid, size_t ssid_len,
+                                   char *pass, size_t pass_len);
 
 /**
  * Get the event group for WiFi state (WIFI_CONNECTED_BIT / WIFI_FAIL_BIT).
